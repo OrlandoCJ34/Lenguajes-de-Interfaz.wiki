@@ -8,10 +8,8 @@ Aunque el Lenguaje ensamblador no se usa muy a menudo por ser un lenguaje de baj
 
 Sistemas Embebidos
 <p>
-<sub>
 es comúnmente utilizado en laprogramación de sistemas embebidos, donde el requerimiento de recursos es limitadoy el tamaño del código es un factor crítico
 
 Optimizaciones de Codigo
 <p>
-<sub>
 Programar en lenguaje ensamblador nos da la posibilidad del control mas especifico del hardware, por ende podemos hacer que una aplicacion o un software este completamente optimizado en la mayoria de los casos que si lo hicieramos con lenguajes como Java o C++ que son lenguajes de alto nivel
