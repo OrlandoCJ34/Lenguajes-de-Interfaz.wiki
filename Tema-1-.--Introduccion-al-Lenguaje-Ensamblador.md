@@ -83,12 +83,24 @@ padding-top:1em>
 <li> DDR2 : transmisión de datos aún más rápida y una mayor eficiencia en el uso de energía funciona de 400 a 800Mhz </li>
 <li> DDR3 : Aumenta la eficiencia energética y una mayor transmisión de datos funciona de 800 a 1600Mhz </li>
 <li> DDR4 : Esta memoria es el estándar ofrece velocidades desde 2133 hasta 3600Mhz </li>
-<li> DDR5 : Estas aun están siendo implementadas en las nuevas generaciones la única desventaja es que tienen latencias mas altas
+<li> DDR5 : Estas aun están siendo implementadas en las nuevas generaciones la desventaja es que tienen latencias mas altas
 
 <img src="https://ddtech.mx/assets/uploads/0177c7cc60671b155c309ff037b109ab.png"
 width="300"
 height="150"
 padding-top:1em>
+
+<h1>1.4 Concepto de Interrupciones
+
+<h3>¿Qué son las Interrupciones?
+<p>son señales de software en el sistema operativo de una computadora que permite que un programa pueda ser interrumpido para realizar otro evento
+<img src="https://karenescobarj.files.wordpress.com/2009/03/inte4.jpg?w=470"
+width="500"
+height="300"
+padding-top:1em>
+
+<h3> Interrupciones de Software
+
 
 
 
