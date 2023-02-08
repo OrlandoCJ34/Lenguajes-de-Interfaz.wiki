@@ -21,7 +21,7 @@ Programar en lenguaje ensamblador nos da la posibilidad del control mas especifi
 <h2>Componentes Principales de una computadora:
 
 <ul>
-<li> <p> Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora</li>
+<li>Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora<p></li>
 </ul>
 
 
