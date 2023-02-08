@@ -18,7 +18,7 @@ Es Usado en la programación de sistemas embebidos, donde los recursos son muy l
 Programar en lenguaje ensamblador nos da la posibilidad del control mas especifico del hardware, por ende podemos hacer que una aplicacion o un software este completamente optimizado en la mayoria de los casos que si lo hicieramos con lenguajes como Java o C++ que son lenguajes de alto nivel
 
 <h1>1.2 El procesador y sus registros internos
-<br>
+
 <h2>Componentes Principales de una computadora
 
 <li>Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora basicamente realiza todo tipo de procesos</li>
