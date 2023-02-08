@@ -80,8 +80,8 @@ padding-top:1em>
 <li> DRAM : requiere ser refrescada constantemente para mantener los datos almacenados</li>
 <li> SDRAM : sincroniza su reloj con el reloj de la placa base</li> 
 <li> DDR : Es una versión más rápida de la SDRAM, que permite una tasa de transmisión de datos doble </li>
-<li> DDR2 : permite una tasa de transmisión de datos aún más rápida y una mayor eficiencia en el uso de energía funciona de 400 a 800Mhz</li>
-<li> DDR3 : Aumenta la eficiencia energética en comparación con su antecesor y una mayor transmisión de datos funciona de 800 a 1600Mhz </li>
+<li> DDR2 : transmisión de datos aún más rápida y una mayor eficiencia en el uso de energía funciona de 400 a 800Mhz </li>
+<li> DDR3 : Aumenta la eficiencia energética y una mayor transmisión de datos funciona de 800 a 1600Mhz </li>
 <li> DDR4 : Esta memoria es el estándar ofrece velocidades desde 2133 hasta 3600Mhz </li>
 <li> DDR5 : Estas aun están siendo implementadas en las nuevas generaciones la única desventaja es que tienen latencias mas altas
 
