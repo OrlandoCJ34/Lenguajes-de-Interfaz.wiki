@@ -20,8 +20,8 @@ Programar en lenguaje ensamblador nos da la posibilidad del control mas especifi
 <h1>1.2 El procesador y sus registros internos
 <h2>Componentes Principales de una computadora:
 
-<ul>
-<li>Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora<p></li>
-</ul>
+
+<li>Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora</li>
+
 
 
