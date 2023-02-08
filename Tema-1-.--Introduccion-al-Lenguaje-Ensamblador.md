@@ -20,7 +20,7 @@ Programar en lenguaje ensamblador nos da la posibilidad del control mas especifi
 <h1>1.2 El procesador y sus registros internos
 <br>
 <h2>Componentes Principales de una computadora
-<p>
+
 <li>Unidad Central de Procesamiento (CPU): Es el cerebro de la computadora basicamente realiza todo tipo de procesos</li>
 <li>Tarjeta Madre: Es donde se conectan todos los componentes de una computadora desde el procesador hasta la memoria ram,etc</li>
 <li>Memoria RAM(Random Access Memory): Almacena los datos y programas que se están utilizando asi como aqui es donde se precarga el sistema operativo.</li>
