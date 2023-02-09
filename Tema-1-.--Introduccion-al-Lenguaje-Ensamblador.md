@@ -4,7 +4,7 @@
 El lenguaje ensamblador es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaje de máquina de un procesador por ejemplo no es lo mismo programar ensamblador en una computadora con un procesador Intel que en una con AMD o ARM
 
 <img src="https://ca-times.brightspotcdn.com/dims4/default/0024be9/2147483647/strip/true/crop/3000x2000+0+0/resize/840x560!/quality/80/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fa0%2F59%2F4a3d335342c8aefe33785370c922%2Fla-oe-duckworth-ungar-chatbot-chat-gpt-white.gif"
-width="600"
+width="500"
 height="400"
 padding-top:1em>
 
@@ -21,8 +21,8 @@ Programar en lenguaje ensamblador nos da la posibilidad del control mas especifi
 <h1>1.2 El procesador y sus registros internos
 
 <img src="https://ecciarquitecturadehardwarecr.files.wordpress.com/2016/09/img2.png?w=756"
-width="600"
-height="400"
+width="500"
+height="300"
 padding-top:1em>
 
 <h3>Componentes Principales de una computadora
@@ -50,7 +50,7 @@ Poco después los ingenieros electrónicos comenzaron a desarrollar compuertas l
 <p>Un microprocesador es un chip o un circuito donde se almacenan todos los transistores del CPU asi como su arquitectura, las unidades de ejecución, los registros y la unidad de control, la alu,etc. La combinación de flip-flops, compuertas lógicas y transistores en un solo chip permitió a los ingenieros crear procesadores más pequeños, más rápidos y más eficientes. Actualmente los procesadores se crean en tamaños de 7nm para abajo 
 
 <h2> Arquitecturas 
-<h4> La arquitectura es la forma en la que un procesador realiza sus ciclos de instrucciones para realizar un proceso
+<p> La arquitectura es la forma en la que un procesador realiza sus ciclos de instrucciones para realizar un proceso
 <h3> Las Arquitecturas mas conocidas son:
 <li>Arquitectura Von Neumann (1946)</li>
 <li>Arquitectura Harvard (1950)</li>
