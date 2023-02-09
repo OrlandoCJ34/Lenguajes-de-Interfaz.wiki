@@ -47,11 +47,11 @@ padding-top:1em>
 Poco después los ingenieros electrónicos comenzaron a desarrollar compuertas lógicas basadas en transistores. Las compuertas lógicas son elementos básicos que pueden realizar operaciones lógicas. A medida que la tecnología avanzó, los flip-flops y las compuertas lógicas se integraron en chips más grandes y complejos, conocidos como microprocesadores
 
 <h2> Microprocesadores
-<p>Un microprocesador es un chip o un circuito donde se almacenan todos los transistores del CPU asi como su arquitectura, las unidades de ejecución, los registros y la unidad de control, la alu,etc. La combinación de flip-flops, compuertas lógicas y transistores en un solo chip permitió a los ingenieros crear procesadores más pequeños, más rápidos y más eficientes. Actualmente los procesadores se crean en tamaños de 7nm para abajo 
+<p>Un microprocesador es un chip o un circuito donde se almacenan todos los transistores del CPU así como su arquitectura, las unidades de ejecución, los registros y la unidad de control, la alu,etc. La combinación de flip-flops, compuertas lógicas y transistores en un solo chip permitió a los ingenieros crear procesadores más pequeños, más rápidos y más eficientes. Actualmente los procesadores se crean en tamaños de 7nm para abajo 
 
 <h2> Arquitecturas 
 <p> La arquitectura es la forma en la que un procesador realiza sus ciclos de instrucciones para realizar un proceso
-<h3> Las Arquitecturas mas conocidas son:
+<p> Las Arquitecturas mas conocidas son:
 <li>Arquitectura Von Neumann (1946)</li>
 <li>Arquitectura Harvard (1950)</li>
 <li>Arquitectura CISC (1960s-1970s)</li>
@@ -93,13 +93,16 @@ padding-top:1em>
 <h1>1.4 Concepto de Interrupciones
 
 <h3>¿Qué son las Interrupciones?
-<p>son señales de software en el sistema operativo de una computadora que permite que un programa pueda ser interrumpido para realizar otro evento
+<p>son señales de software en el sistema operativo de una computadora que permite que un programa pueda ser interrumpido 
+para realizar otro evento
 <img src="https://karenescobarj.files.wordpress.com/2009/03/inte4.jpg?w=470"
 width="500"
 height="300"
 padding-top:1em>
 
 <h3> Interrupciones de Software
+<p> Son aquellas generadas por el propio software, como una excepción, una llamada a sistema, una interrupción programada
+Un ejemplo de estas es el famoso "alt+del+supr" el cual interrumpe al sistema para llamar a la interrupción del task manager
 
 
 
