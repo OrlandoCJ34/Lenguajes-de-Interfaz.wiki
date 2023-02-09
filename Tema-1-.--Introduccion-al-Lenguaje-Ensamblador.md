@@ -93,8 +93,7 @@ padding-top:1em>
 <h1>1.4 Concepto de Interrupciones
 
 <h3>¿Qué son las Interrupciones?
-<p>son señales de software en el sistema operativo de una computadora que permite que un programa pueda ser interrumpido 
-para realizar otro evento
+<p>son excepcion de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
 <img src="https://karenescobarj.files.wordpress.com/2009/03/inte4.jpg?w=470"
 width="500"
 height="300"
