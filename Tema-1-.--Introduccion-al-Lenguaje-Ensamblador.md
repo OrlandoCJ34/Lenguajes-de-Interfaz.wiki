@@ -275,7 +275,7 @@ padding-top:1em>
 <li>Sección de código</li>
 <p> En esta sección se escriben las instrucciones en lenguaje ensamblador.
 <li>Sección de etiquetas</li>
-<p> se pueden definir etiquetas que hacen referencia a direcciones específicas en el código o en los datos.
+<p> Se pueden definir etiquetas que hacen referencia a direcciones específicas en el código o en los datos.
 
 
 
