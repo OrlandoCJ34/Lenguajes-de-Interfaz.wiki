@@ -181,15 +181,30 @@ AL<code>MOV AL,[0x1234] </code>
 
 <h3> Direccionamiento de Desplazamiento
 <p> es un tipo de direccionamiento que utiliza una dirección base y un desplazamiento o offset para calcular la dirección final de una operación
-<li>Ejemplo: </li>
+<li>Ejemplo: </li> <code> MOV AX, [BX + 10] </code> <p> el registro <code> BX </code> es la dirección base, y el número <code> 10 </code> es el desplazamiento. Juntos, estos dos valores se suman para obtener la dirección final en la memoria RAM
 
 <h3> Direccionamiento por Indexación
 <p> Este modo permite acceder a una dirección en la memoria a través de una dirección que se encuentra en un registro específico y un desplazamiento adicional que se especifica por un índice 
-<li>Ejemplo: </li>
+<li>Ejemplo: </li> <code> MOV AX, [BX + SI + 4] </code> se está moviendo el contenido de la dirección de memoria en <code> BX + SI + 4</code> a      <code> AX BX y SI </code> son registros que contienen valores numéricos y 4 es un desplazamiento fijo.
 
+<h1> 1.7 Proceso de ensamblado y ligado
+<p> El proceso de ensamblado y ligado consiste en varias etapas principales en la creación de un programa ejecutable a partir del código fuente escrito en lenguaje de bajo nivel, como el ensamblador para poder ejecutar un programa necesitaremos hacer el ensamblado, compilado y linker o ligado
 
+<h3> Ensamblado: 
+<p> El código fuente es escrito en ASCII para lo cual podemos usar cualquier editor de texto como un bloc de notas, después se convierte a código objeto dado que es un archivo binario debemos usar un ligado para hacer nuestro programa ejecutable
 
+<h3> Linker o Ligado:
+<p> El código objeto generado en la etapa de ensamblado se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo.
 
+<h3> Tipo de ensamblador
+<li> Ensamblador de bajo nivel</li> 
+<li> Ensamblador de nivel medio</li> 
+<li> Ensamblador de alto nivel</li> 
+
+<h3> Tipos de Linkers
+<li> Estáticos: </li> <p> crean un archivo ejecutable independiente que contiene todas las secciones necesarias y los recursos necesarios para su ejecución.
+
+<li> Dinámicos: </li> <p> crean un archivo ejecutable que depende de bibliotecas externas para su ejecución
 
 
 
