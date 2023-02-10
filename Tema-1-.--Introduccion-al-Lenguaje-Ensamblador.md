@@ -92,14 +92,16 @@ padding-top:1em>
 
 <h1>1.4 Concepto de Interrupciones
 
-<h3>¿Qué son las Interrupciones?
-<p>son excepciones de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
-es también una suspensión temporal que hace el cpu para atender otra instrucción mas importante
 <img src="https://karenescobarj.files.wordpress.com/2009/03/inte4.jpg?w=470"
-align="left"
 width="500"
 height="300"
 padding-top:1em>
+
+<h3>¿Qué son las Interrupciones?
+<p>son excepciones de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
+es también una suspensión temporal que hace el cpu para atender otra instrucción mas importante
+
+<h2> Clasificación de interrupciones
 
 <h3> Interrupciones de Software
 <p> Son aquellas generadas por el propio software, como una excepción, una llamada a sistema, una interrupción programada
@@ -122,9 +124,73 @@ Un ejemplo de estas es el famoso "alt+del+supr" el cual interrumpe al sistema pa
 <p> Son generadas por un timer o un contador interno a la CPU para indicar que ha transcurrido un tiempo específico o en un lapso de tiempo 
 
 <h2> Sistema de Prioridad
-<li> Interrupciones Simultaneas
-<li> Interrupciones Anidadas
-<li> Inhibición de interrupciones
+<li> <b>Interrupciones simultáneas:</b> se refiere a que puedan existir varias interrupciones activas
+<li> <b>Interrupciones anidadas: </b> mientras se esta ejecutando una interrupción puede llegar otra señal de interrupción
+<li> <b>Inhibición de interrupciones: </b> se desactivan la entrada de otras interrupciones en lo que se atiende a la interrupción activa
+
+
+<h1> 1.5 Llamadas a servicios del sistema
+
+<img src="https://www.srn-ti.cl/media/k2/items/cache/0b1ad7a7b79268a1f4558db78e092446_XL.jpg"
+width="300"
+height="150"
+padding-top:1em>
+
+<p> Es un mecanismo en el cual un programa solicita ciertos servicios al sistema operativo
+el acceso a ciertos recursos del sistema requieren la ejecución de código en modo con privilegios, el sistema operativo ofrece un conjunto de métodos o funciones que el programa puede emplear para acceder a dichos recursos la cual se realiza a través de una interrupción especial
+
+<h3> Ejemplos de llamadas de servicios del sistema
+<li> open(): para abrir un archivo </li>
+<li> read(): para leer datos de un archivo </li>
+<li> write(): para escribir datos en un archivo </li>
+<li> fork(): para crear un proceso hijo </li>
+<li> execve(): para ejecutar un programa en el sistema </li>
+<li> Terminar (end), abortar (abort) </li>
+<li> request(): solicitar dispositivo  </li>
+<li> release(): liberar dispositivo  </li>
+
+<h3> Llamadas al sistema no bloqueantes
+<p> Son aquellas llamadas en las que, si lo que se solicita no está disponible, el proceso no se queda bloqueado, sino que devuelven un valor especial indicando la condición de información no disponible
+
+<h3> Llamadas al sistema bloqueantes
+<p> La aplicación se bloquea a la espera del resultado. Si un thread hace una llamada bloqueante, todos los threads se bloquearán.
+Si hace una llamada no bloqueante, los demás hilos podrán seguir ejecutando.
+
+<h1> 1.6 Modos de Direccionamiento
+<p>Son los diferentes métodos que se utilizan para especificar la ubicación de un dato o dirección en la memoria
+
+<h2> Tipos de direccionamiento
+
+<h3> Direccionamiento Inmediato
+<p> Es un modo de direccionamiento en el que el valor que se utiliza como operando está directamente incluido en la instrucción, Este modo de direccionamiento es muy útil cuándo se necesita un valor constante para realizar alguna operación
+<li> <b>Ejemplo:</li></b> <code> MOV AX, 5 ;</code> carga el valor 5 en <code>AX</code>
+
+<h3> Direccionamiento Absoluto
+<p> Este modo utiliza una dirección fija en la memoria para acceder a un dato
+<li> Ejemplo: el byte en la dirección absoluta 0x1234 será leído y colocado en el registro
+AL<code>MOV AL,[0x1234] </code>
+
+<h3> Direccionamiento Indirecto
+<p> Este modo permite acceder a un dato a través de una dirección que se encuentra en otra ubicación en la memoria
+<li> Ejemplo: </li>
+<p> <code>MOV AX, [BX] </code> el contenido de la dirección de memoria apuntada por BX se cargaría en el registro AX
+
+<h3> Direccionamiento Relativo 
+<p> Este modo utiliza una dirección relativa a la posición actual del programa para acceder a un dato en la memoria
+<li>Ejemplo: </li> <code> MOV AX, [BP + 4]</code> la instrucción MOV está moviendo el valor que se encuentra en la dirección  <code>BP + 4</code> a <code>+AX</code>
+
+<h3> Direccionamiento de Desplazamiento
+<p> es un tipo de direccionamiento que utiliza una dirección base y un desplazamiento o offset para calcular la dirección final de una operación
+<li>Ejemplo: </li>
+
+<h3> Direccionamiento por Indexación
+<p> Este modo permite acceder a una dirección en la memoria a través de una dirección que se encuentra en un registro específico y un desplazamiento adicional que se especifica por un índice 
+<li>Ejemplo: </li>
+
+
+
+
+
 
 
 
