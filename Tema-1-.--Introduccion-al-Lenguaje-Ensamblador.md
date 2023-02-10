@@ -43,6 +43,13 @@ padding-top:1em>
 <li>Teclado y Mouse: Dispositivos necesarios de entrada para interactuar con la pc.</li>
 <br>
 <h1>Evolución de los transistores
+
+<img src="https://i0.wp.com/www.ingmecafenix.com/wp-content/uploads/2019/08/TIpos-transistores-portada-1.webp?fit=1920%2C1080&ssl=1"
+width="500"
+height="300"
+padding-top:1em>
+
+
 <p>fue inventado en 1947 y rápidamente se convirtió en un componente clave en la electrónica, se descubrió que también podían ser usados para crear circuitos lógicos básicos.
 Poco después los ingenieros electrónicos comenzaron a desarrollar compuertas lógicas basadas en transistores. Las compuertas lógicas son elementos básicos que pueden realizar operaciones lógicas. A medida que la tecnología avanzó, los flip-flops y las compuertas lógicas se integraron en chips más grandes y complejos, conocidos como microprocesadores
 
@@ -188,6 +195,13 @@ AL<code>MOV AL,[0x1234] </code>
 <li>Ejemplo: </li> <code> MOV AX, [BX + SI + 4] </code> se está moviendo el contenido de la dirección de memoria en <code> BX + SI + 4</code> a      <code> AX BX y SI </code> son registros que contienen valores numéricos y 4 es un desplazamiento fijo.
 
 <h1> 1.7 Proceso de ensamblado y ligado
+
+<img src="https://user-images.githubusercontent.com/95391107/218010237-86bf7809-2788-44ca-be76-5408d9074102.png"
+width="450"
+height="350"
+padding-top:1em>
+
+
 <p> El proceso de ensamblado y ligado consiste en varias etapas principales en la creación de un programa ejecutable a partir del código fuente escrito en lenguaje de bajo nivel, como el ensamblador para poder ejecutar un programa necesitaremos hacer el ensamblado, compilado y linker o ligado
 
 <h3> Ensamblado: 
