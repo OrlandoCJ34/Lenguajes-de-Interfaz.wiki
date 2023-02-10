@@ -93,8 +93,10 @@ padding-top:1em>
 <h1>1.4 Concepto de Interrupciones
 
 <h3>¿Qué son las Interrupciones?
-<p>son excepcion de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
+<p>son excepciones de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
+es también una suspensión temporal que hace el cpu para atender otra instrucción mas importante
 <img src="https://karenescobarj.files.wordpress.com/2009/03/inte4.jpg?w=470"
+align="left"
 width="500"
 height="300"
 padding-top:1em>
@@ -102,6 +104,27 @@ padding-top:1em>
 <h3> Interrupciones de Software
 <p> Son aquellas generadas por el propio software, como una excepción, una llamada a sistema, una interrupción programada
 Un ejemplo de estas es el famoso "alt+del+supr" el cual interrumpe al sistema para llamar a la interrupción del task manager
+
+<h3> Interrupciones de Hardware
+<p> Estas se producen como independientemente de las instrucciones del procesador por lo general son producidas por dispositivos de entrada/salida como por ejemplo:<b> Disco Duro, Teclado, Mouse, o una Tarjeta Grafica/Video
+
+<h3> Interrupciones de Nivel Alto
+<p> Estas interrupciones son las que tienen mas prioridad en el cpu, una interrupción de este tipo puede interrumpir a una de bajo nivel pero una de bajo no puede interrumpir a una de alto
+
+
+<h3> Interrupciones de Nivel Bajo
+<p> Son interrupciones con menor prioridad que las de alto nivel y estas se manejan en el orden en el que se reciben
+
+<h3>Interrupciones de Servicio
+<p> Son aquellas que proporcionan un servicio específico a la CPU, como la gestión del reloj o la entrada/salida de datos.
+
+<h3>Interrupciones de Tiempo
+<p> Son generadas por un timer o un contador interno a la CPU para indicar que ha transcurrido un tiempo específico o en un lapso de tiempo 
+
+<h2> Sistema de Prioridad
+<li> Interrupciones Simultaneas
+<li> Interrupciones Anidadas
+<li> Inhibición de interrupciones
 
 
 
