@@ -9,14 +9,14 @@ height="400"
 padding-top:1em>
 
 
-Aunque el Lenguaje ensamblador no se usa muy a menudo por ser un lenguaje de bajo nivel se sigue usando para realizar optimizaciones a software de forma mas rapida y eficiente ya que podemos controlar las exepciones a nivel de hardware y por lo tanto podemos tener un poco mas de control sobre que y que no podemos optimizar 
+Aunque el Lenguaje ensamblador no se usa muy a menudo por ser un lenguaje de bajo nivel se sigue usando para realizar optimizaciones a software de forma mas rápida y eficiente ya que podemos controlar las excepciones a nivel de hardware y por lo tanto podemos tener un poco mas de control sobre que y que no podemos optimizar 
 
 <h2>Sistemas Embebidos
 <p>
 Es Usado en la programación de sistemas embebidos, donde los recursos son muy limitados y el tamaño del código es importante para optimizar lo que mas se pueda
-<h2>Optimizaciones de Codigo
+<h2>Optimizaciones de Código
 <p>
-Programar en lenguaje ensamblador nos da la posibilidad del control mas especifico del hardware, por ende podemos hacer que una aplicacion o un software este completamente optimizado en la mayoria de los casos que si lo hicieramos con lenguajes como Java o C++ que son lenguajes de alto nivel
+Programar en lenguaje ensamblador nos da la posibilidad del control mas especifico del hardware, por ende podemos hacer que una aplicación o un software este completamente optimizado en la mayoría de los casos que si lo hiciéramos con lenguajes como Java o C++ que son lenguajes de alto nivel
 
 <h1>1.2 El procesador y sus registros internos
 
@@ -99,7 +99,7 @@ padding-top:1em>
 
 <h3>¿Qué son las Interrupciones?
 <p>son excepciones de software en el SO que permite que un programa pueda ser interrumpido para abrir otro
-es también una suspensión temporal que hace el cpu para atender otra instrucción mas importante
+es también una suspensión temporal que hace el CPU para atender otra instrucción mas importante
 
 <h2> Clasificación de interrupciones
 
@@ -111,7 +111,7 @@ Un ejemplo de estas es el famoso "alt+del+supr" el cual interrumpe al sistema pa
 <p> Estas se producen como independientemente de las instrucciones del procesador por lo general son producidas por dispositivos de entrada/salida como por ejemplo:<b> Disco Duro, Teclado, Mouse, o una Tarjeta Grafica/Video
 
 <h3> Interrupciones de Nivel Alto
-<p> Estas interrupciones son las que tienen mas prioridad en el cpu, una interrupción de este tipo puede interrumpir a una de bajo nivel pero una de bajo no puede interrumpir a una de alto
+<p> Estas interrupciones son las que tienen mas prioridad en el CPU, una interrupción de este tipo puede interrumpir a una de bajo nivel pero una de bajo no puede interrumpir a una de alto
 
 
 <h3> Interrupciones de Nivel Bajo
@@ -240,6 +240,28 @@ codigo ENDS
 END inicio
 </code></pre>
 <p> Una vez terminado el código lo guardamos en formato <b>.nasm</b> para compilarlo y una vez compilado leemos el archivo con el código objeto que nos arrojo el compilador y lo leemos ya sea en una pc con Linux o Windows
+
+<h2> NASM
+
+<img src="https://seeklogo.com/images/N/netwide-assembler-logo-69947C0757-seeklogo.com.png"
+width="500"
+height="300"
+padding-top:1em>
+
+
+
+<p> NASM es un acrónimo de Netwide Assembler, es un ensamblador libre y de código abierto utilizado para crear programas en lenguaje ensamblador en sistemas operativos como Linux y Windows
+<h3> Características de NASM
+<li>Sección de definición de sección</li>
+<p> Aquí se definen las secciones de memoria en las que se guardarán los datos y código
+<li>Sección de directivas</li>
+<p> Se establecen las directivas que el ensamblador utilizará para el ensamblado.
+<li>Sección de datos</li>
+<p> Se declaran las variables y se definen los valores iniciales de las mismas
+<li>Sección de código</li>
+<p> En esta sección se escriben las instrucciones en lenguaje ensamblador.
+<li>Sección de etiquetas</li>
+<p> se pueden definir etiquetas que hacen referencia a direcciones específicas en el código o en los datos.
 
 
 
