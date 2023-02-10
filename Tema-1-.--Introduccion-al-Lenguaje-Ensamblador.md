@@ -197,14 +197,52 @@ AL<code>MOV AL,[0x1234] </code>
 <p> El código objeto generado en la etapa de ensamblado se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo.
 
 <h3> Tipo de ensamblador
-<li> Ensamblador de bajo nivel</li> 
-<li> Ensamblador de nivel medio</li> 
+<li> Ensamblador de bajo nivel</li>
+<p> Trabaja directamente el código máquina y es más rápido y eficiente con la administración de recursos
+<li> Ensamblador de nivel medio</li>
+<p> Utiliza una sintaxis más cercana al lenguaje de programación de alto nivel es mas fácil de leer y entender 
 <li> Ensamblador de alto nivel</li> 
+<p> Es el ensamblador que es mas fácil de leer y entender es el mas utilizado hoy en día 
 
 <h3> Tipos de Linkers
-<li> Estáticos: </li> <p> crean un archivo ejecutable independiente que contiene todas las secciones necesarias y los recursos necesarios para su ejecución.
+<li> Estáticos: </li> 
+<p> Crean un archivo ejecutable independiente que contiene todas las secciones necesarias y los recursos necesarios para su ejecución.
 
-<li> Dinámicos: </li> <p> crean un archivo ejecutable que depende de bibliotecas externas para su ejecución
+<li> Dinámicos: </li> 
+<p> Crean un archivo ejecutable que depende de bibliotecas externas para su ejecución
+
+<h1> 1.8 Desplegado de mensajes en el Monitor
+
+<img src="https://static.wixstatic.com/media/426554_5a26356a008f42959d90243ed4191936.jpg/v1/fill/w_728,h_457,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/426554_5a26356a008f42959d90243ed4191936.jpg"
+width="450"
+height="350"
+padding-top:1em>
+
+<h3> Mensajes en el monitor:
+<p> El texto que se muestra en el monitor se escribe en la RAM de visualización de video, para después enviarlos al monitor mediante el driver de video.
+el driver de video es en sí un microprocesador que libera a la CPU principal del trabajo de controlar el hardware de video también conocido como GPU
+<br>
+<p>Podemos comenzar a escribir las instrucciones que le indicarán a la computadora que mensaje y como lo va a desplegar
+una vez que acabemos de escribir las instrucciones hay que poner la palabra reservada "ENDS" para indicar que allí termina el código
+<pre><code>datos SEGMENT
+cadena DB "Hola Mundo$"
+datos ENDS
+codigo SEGMENT
+ASSUME CS:codigo,ds:datos
+inicio :MOV AX, datos
+        MOV DS, AX
+        MOV AH,09h
+        MOV DX,offset cadena
+        INT 21h
+fin: MOV AH,4Ch
+        INT 21h
+codigo ENDS
+END inicio
+</code></pre>
+<p> Una vez terminado el código lo guardamos en formato <b>.nasm</b> para compilarlo y una vez compilado leemos el archivo con el código objeto que nos arrojo el compilador y lo leemos ya sea en una pc con Linux o Windows
+
+
+
 
 
 
