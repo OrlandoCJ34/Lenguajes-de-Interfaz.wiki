@@ -51,5 +51,8 @@ Finalmente, una vez que tengamos nuestro archivo ejecutable procedemos a ejecuta
 <h3> Referencias </h3>
 
 *Hello world in Linux x86-64 assembly. (2018, 10 marzo). jameshfisher.com.* https://jameshfisher.com/2018/03/10/linux-assembly-hello-world/
+<br>
 *Marker, G. (2022, 12 noviembre). El lenguaje ensamblador. Tecnología + Informática.* https://www.tecnologia-informatica.com/el-lenguaje-ensamblador/
+<br>
+*Lenguajes de Programación: Entornos de programación. (s. f.).* http://descargas.pntic.mec.es/mentor/visitas/nav_Inici_Progr/lenguajes/len20.html
 
