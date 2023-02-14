@@ -46,7 +46,10 @@ Finalmente, una vez que tengamos nuestro archivo ejecutable procedemos a ejecuta
 <br>
 <h3> Conclusiones
 <p>En conclusión, aprendimos a configurar el entorno para empezar a usar el lenguaje ensamblador “NASM” en el cual pudimos observar con certeza como podemos compilar código de ensamblador realizado en un bloc de notas o en visual a un lenguaje objeto y como resultado obtenemos un programa ejecutable el cual lo podemos visualizar en la consola de Linux.
-<br>
 
-<h3> Referencias
-*Hello world in Linux x86-64 assembly. (2018, 10 marzo). jameshfisher.com.* [1](https://jameshfisher.com/2018/03/10/linux-assembly-hello-world/)
+
+<h3> Referencias </h3>
+
+*Hello world in Linux x86-64 assembly. (2018, 10 marzo). jameshfisher.com.* https://jameshfisher.com/2018/03/10/linux-assembly-hello-world/
+*Marker, G. (2022, 12 noviembre). El lenguaje ensamblador. Tecnología + Informática.* https://www.tecnologia-informatica.com/el-lenguaje-ensamblador/
+
