@@ -127,6 +127,38 @@ _start:
 <p> <code> TEST al, 1: </code> Verifica que el valor almacenado en al sea 1.
 
 
-
 # 2.5 Saltos
+<p>¿Qué son los saltos?
+Los saltos son instrucciones que permiten al programador cambiar el orden de ejecución del programa según sea necesario, existen los saltos condicionales y los saltos incondicionales
+
+## Saltos Incondicionales
+<p> Los saltos incondicionales se utilizan mediante la instrucción JMP, la cual transfiere el control a la línea especificada después de la palabra JMP, la cual puede ser un valor directo o una etiqueta.
+
+También se puede contar como un salto incondicional la instrucción CALL, la cual llama una procedimiento y al terminarla devuelve el control a la línea siguiente de donde se inicio la llamada
+
+Ejemplo: 
+
+ <code> Salto: </code> Etiqueta a la que se hará referencia para el salto incondicional.
+ <code>JMP Salto: </code> Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto.
+
+
+## Saltos Condicionales
+
+<p>Los saltos condicionales transfieren el control del programa a la ubicación que se les dé como parámetro si al hacer una comparación se cumple la condición establecida en el salto
+
+saltos condicionales
+
+<li> <b> JA (Jump if Above):</b> Salta cuando el valor es superior  </li>
+<li> <b> JAE (Jump if Above or Equal): </b> Salta cuando el valor es superior o igual  </li>
+<li> <b> JB (Jump if Below): </b> Salta cuando el valor es menor  </li>
+<li> <b> JBE (Jump if Below or Equal): </b> Salta cuando el valor es menor o igual  </li>
+<li> <b> JE (Jump if Equal): </b> Salta cuando el valor es igual. </li>
+<li> <b> JZ (Jump if Zero): </b> Salta cuando el valor es cero.  </li>
+<li> <b> JNE (Jump if Not Equal): </b> Salta cuando el valor no es igual. </li>
+<li> <b> JNZ (Jump if Not Zero):</b> Salta cuando el valor no es cero. </li>
+<li> <b> JG (Jump if Greater): </b> Salta cuando el valor es mayor </li>
+<li> <b> JGE (Jump if Greater or Equal): </b> Salta cuando el valor es mayor o igual </li>
+<li> <b> JL (Jump if Less):</b>  Salta cuando el valor es menor </li>
+<li> <b> JLE (Jump if Less or Equal): </b> Salta cuando el valor es menor o igual </li
+
 
