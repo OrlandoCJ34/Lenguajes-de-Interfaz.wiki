@@ -2,8 +2,14 @@
 
 ## Practicas 
 
-###  [Practica 1  - Unidad 2](https://www.youtube.com/watch?v=g1Bx5J7Vsu4)
+###  [Practica 1 - Unidad 2](https://www.youtube.com/watch?v=g1Bx5J7Vsu4)
 
 ###  [Practica 2 - Unidad 2](https://docs.google.com/document/d/1WhX0Ca84DcYtuqRwXdzV66JChd0TbetC/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
 
+###  [Practica 3 - Unidad 2](https://docs.google.com/document/d/1LfyNWh8pz8uH3jSeXEAA79FiZMUDf9Hw/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 4 - Unidad 2](https://docs.google.com/document/d/1y_rZf87jvujE6ldAuqwm0DldrWytsbEU/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
 ###  [Practica 5 - Unidad 2](https://docs.google.com/document/d/1oa4ZqlJ7hOBNkh2lrcRhiXEcA8Rf5xvy/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 6 - Unidad 2](https://docs.google.com/document/d/11fKVwtbO02FRu8mRR8QNfmvHXQl0eWcq/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
