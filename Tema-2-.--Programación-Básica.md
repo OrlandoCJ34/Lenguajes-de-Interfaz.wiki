@@ -159,6 +159,16 @@ saltos condicionales
 <li> <b> JG (Jump if Greater): </b> Salta cuando el valor es mayor </li>
 <li> <b> JGE (Jump if Greater or Equal): </b> Salta cuando el valor es mayor o igual </li>
 <li> <b> JL (Jump if Less):</b>  Salta cuando el valor es menor </li>
-<li> <b> JLE (Jump if Less or Equal): </b> Salta cuando el valor es menor o igual </li
+<li> <b> JLE (Jump if Less or Equal): </b> Salta cuando el valor es menor o igual </li>
+
+# 2.6 Ciclos condicionales
 
 
+# 2.7 Incremento y decremento
+
+
+# 2.8 Captura de cadenas con formato
+
+# 2.9 Instrucciones aritméticas
+
+# 2.10 Manipulación de la pila
