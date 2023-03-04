@@ -13,3 +13,11 @@
 ###  [Practica 5 - Unidad 2](https://docs.google.com/document/d/1oa4ZqlJ7hOBNkh2lrcRhiXEcA8Rf5xvy/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
 
 ###  [Practica 6 - Unidad 2](https://docs.google.com/document/d/11fKVwtbO02FRu8mRR8QNfmvHXQl0eWcq/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 7 - Unidad 2](https://docs.google.com/document/d/1qSCWMVqvRrlviu-dkQY9xkwlFlKJmmes/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 8 - Unidad 2](https://docs.google.com/document/d/1xmDdnurl46KEWdOA86gFgeTOHwjvxBim/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 9 - Unidad 2](https://docs.google.com/document/d/1tMqKhPmAK7QHIycVS4i2RagYPGCBIYqF/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 10 - Unidad 2](https://docs.google.com/document/d/1GNa9vn7_DukoPwAcAsuOyMwb1d1lx57K/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
