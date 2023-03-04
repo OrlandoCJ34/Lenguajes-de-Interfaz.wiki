@@ -162,13 +162,133 @@ saltos condicionales
 <li> <b> JLE (Jump if Less or Equal): </b> Salta cuando el valor es menor o igual </li>
 
 # 2.6 Ciclos condicionales
+<p> En programación, a veces es necesario repetir una instrucción un número de veces desconocido o que puede variar durante la ejecución del programa. Para lograr esto, se utilizan los ciclos condicionales, que permiten que la instrucción se ejecute repetidamente mientras se cumpla una condición específica. Una vez que la condición ya no se cumple, el ciclo deja de ejecutarse y el programa continúa con su flujo normal.
+
+<p> En ensamblador no existen como tal los ciclos como el if o el for que existen en java por ejemplo, sin embargo en ensamblador se usa lo que son los saltos incondicionales para hacer los ciclos
+
+Ejemplo: 
+
+<pre>-mov al, 0: Asigna el valor cero al registro al.
+-ciclo: Etiqueta a la que se hará referencia para el ciclo condicional.
+-INC al: Aumenta en 1 el valor del registro al.
+-CMP al, bl : Comparación entre el valor almacenado en al y el almacenado en bl.
+-JL ciclo: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta ciclo si el valor de al es menor al de bl.</pre>
 
 
 # 2.7 Incremento y decremento
+<p> Igual que en lenguajes de alto nivel, en ensamblador existen instrucciones para aumentar o decrementar el contenido de algún registro 
+
+<h3> INC
+<p> Se usa para incrementar en 1 el registro deseado, ejemplo
+<pre>mov ecx, 2 
+inc ecx ; aqui el "inc" incrementa el valor de ecx que es 2 a 3
+</pre>
+
+<h3> DEC
+<p> Se usa para decrementar o reducir en 1 el contenido del registro, ejemplo
+<pre>mov eax,3
+dec eax ; aqui decrementa el valor que tiene al </pre>
 
 
 # 2.8 Captura de cadenas con formato
+<p> El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones que podemos usar en ensamblador son las siguientes:
+
+<h3> MOVC
+<p>
+<code> MOVC </code> Esta instrucción permite transferir un carácter de una cadena.
+
+<h3> MOVW
+<p>
+<code> MOVW </code> Esta instrucción permite transferir una palabra de una cadena
+
+<h3> CMPC
+<p>
+<code> CMPC </code> Este comando es utilizado para comparar un carácter de una cadena.
+
+<h3> CMPW
+<p>
+<code> CMPW </code> Esta instrucción es utilizada para comparar una palabra de una cadena.
+
+<h3> SCAC
+<p>
+<code> SCAC </code> Esta instrucción permite buscar un carácter de una cadena.
+
+<h3> SCAW
+<p>
+<code> SCAW </code> Esta instrucción se utiliza para buscar una palabra de una cadena.
+
+<h3> LODC 
+<p>
+<code> LODC </code> EEsta instrucción permite cargar un carácter de una cadena.
+
+<h3> LODW
+<p>
+<code> LODW </code> Esta instrucción es utilizada para cargar una palabra de una cadena.
+<h3> STOC
+<p>
+<code> STOC </code> Esta instrucción permite guardar un carácter de una cadena.
+
+<h3> STOW
+<p>
+<code> STOW </code> Esta instrucción es utilizada para guardar  una palabra de una cadena.
+
 
 # 2.9 Instrucciones aritméticas
+<p> En el lenguaje ensamblador se pueden llevar a cabo  4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
+
+<h3> Instrucción de Suma ADD
+<p> Suma los operandos que se le dan y guarda el resultado en el primer operando.
+Ejemplo
+<pre> add ax,bx ; aqui se suman los registros y se guarda en ax </pre>
+
+<h3> Instrucción de Resta SUB 
+<p> Resta el primer operando al segundo y almacena el resultado en el primero.
+Ejemplo:
+<pre> sub ax,bx ; Resta el registo de ax con bx y guarda el resultado en ax </pre>
+
+<h3> Instrucción de multiplicación MUL
+<p> Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará
+Ejemplo:
+<pre> Mul dx ; siempre se multiplica el registro ax por el registro que indiquemos en este caso dx </pre>
+<h3> Instrucción de división DIV
+<p> Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente. Es necesario que DX o AH sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV.
+
+Ejemplo:
+
+<pre> Div bl ;Instrucción que divide los valores en ax y bl. </pre>
+
 
 # 2.10 Manipulación de la pila
+<h2> Pila
+<p> La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando. 
+<p>
+La pila es una estructura de datos tipo LIFO (Last In First Out),esto quiere decir que el ultimo dato que entra es el primero que sale a la hora de pedir los datos. Existen 2 tipos de instrucciones para manipular una pila en ensamblador. 
+
+### <b>PUSH y POP</b>
+<h4> PUSH
+<p> Esta instrucción permite almacenar el contenido del operando dentro de la última posición de la pila.
+Ejemplo:
+<pre> Push ax ; El valor contenido en ax es almacenado en el último espacio de la pila. </pre>
+
+<h4> POP
+<p>Esta instrucción toma el último dato almacenado en la pila y lo carga al operando.
+Ejemplo: 
+<pre> Pop bx  ;El valor contenido en el último espacio de la pila se almacena en el registro </pre>
+
+Ejemplo de uso de push y pop 
+<pre>MODEL tiny 
+.CODE 
+Inicio: ;Punto de entrada al programa 
+Mov AX,5 ;AX=5 
+Mov BX,10 ;BX=10 
+Push AX ;Pila=5 
+Mov AX,BX ;AX=10 
+Pop BX ;BX=5 
+Mov AX,4C00h ;Terminar programa y salir al DOS 
+Int 21h ; 
+END Inicio 
+END
+</pre>
+
+
+
