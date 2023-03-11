@@ -290,5 +290,137 @@ END Inicio
 END
 </pre>
 
+# 2.11 Obtención de cadena con representación decimal
+<p> En este modo, los datos son proporcionados directamente como parte de la instrucción.
+<pre>Mov AX,34h ;
+Copia en AX el número 34h hexadecimal Mov CX,10 ;
+Copia en CX el número 10 en decimal
+.COMMENT
+Programa: PushPop.ASM
+Descripción: Este programa demuestra el uso de las instrucciones para el manejo de la pila, implementando la instrucción XCHG con Push y Pop
+MODEL tiny
+<p>
+Inicio: ;Punto de entrada al programa
+Mov AX,5 ;AX=5
+Mov BX,10 ;BX=10
+Push AX ;Pila=5
+Mov AX,BX ;AX=10
+Pop BX ;BX=5
+Mov AX,4C00h ;Terminar programa y salir al DOS
+Int 21h ;
+END Inicio
+END </pre>
 
 
+# 2.12 Instrucciones lógicas
+<p>Ensamblador cuenta con un grupo de cuatro instrucciones lógicas a nivel de bit, las cuales con excepción de la primera requieren de dos operandos
+Ejemplo:
+
+![instrucciones](https://user-images.githubusercontent.com/95391107/224457811-9e66190e-3112-487a-93f7-b147ef835a9c.jpg)
+
+<h3>Instruccion NOT
+<p> La instrucción NOT o negación requiere un solo operando y su función es cambiar el estado de los bits del mismo, es decir, cambiar los ceros por unos y los unos por ceros.
+
+Ejemplo: 
+<pre> NOT ax  </pre> Se aplica la negación al valor del registro ax
+
+<h3> Instruccion AND
+<p> Esta instrucción también conocida como producto lógico requiere de dos operandos y su valor será igual a uno cuando los bits que se comparen ambos sean uno.
+Ejemplo: 
+<pre>AND ax,bx </pre> 
+<p>Se aplica el producto lógico a los valores de ax y bx.
+
+<h3> Instruccion OR 
+<p> La instrucción OR también conocida como suma lógica requiere de dos operandos y su valor será uno si alguno de los bits que compara es uno
+Ejemplo:
+
+<pre>OR ax,bx </pre>
+<p> Se aplica la suma lógica a los valores de ax y bx.
+
+<h3> Instruccion XOR 
+<p>La instrucción XOR o suma lógica exclusiva requiere dos operandos, los cuales se comparan y el resultado obtenido es uno cuando uno de los bits es uno y el otro cero.
+Ejemplo: 
+<pre> XOR ax,bx </pre>
+<p> Se aplica la instrucción XOR a los valores de ax y bx.
+
+# 2.13 Desplazamiento y rotación
+<p> Las instrucciones de desplazamiento son cuatro: shl, shr, sar y sal; y su objetivo es desplazar los bits de un operando un determinado número de posiciones a la izquierda o a la derecha.
+
+<h3> SHL (Shift Left = desplazamiento a la izquierda)
+
+<p> Se desplazan a la izquierda los bits del operando destino tantas posiciones como indique el operando fuente. El desplazamiento de una posición se realiza de la siguiente forma: el bit de mayor peso del operando se desplaza al bit CF del registro de estado, el resto de los bits se desplazan una posición hacia la izquierda, y la posición de menor peso se rellena con un 0
+
+![shl](https://user-images.githubusercontent.com/95391107/224459349-06773e72-7553-4664-b8a3-9c70bc8776a4.jpg)
+
+<h3> SAL (Shift Arithmetic Left = desplazamiento aritmético a la izquierda)
+<p> El objetivo de un desplazamiento aritmético a la izquierda es multiplicar un operando, interpretado con signo, por una potencia de 2.
+Para llevar a cabo este tipo de desplazamiento, hay que desplazar los bits del operando hacia la izquierda introduciendo ceros por su derecha.
+
+![sal](https://user-images.githubusercontent.com/95391107/224459212-63318aee-98b8-4777-89c8-e97b5f4dc17c.jpg)
+
+<h3> SHR (Shift Right = desplazamiento a la derecha) 
+La instrucción shr funciona de la misma forma que shl, pero desplazando los bits a la derecha en lugar de a la izquierda.
+
+![shr](https://user-images.githubusercontent.com/95391107/224459329-daf325b5-d2fc-47be-8894-49e01342e878.jpg)
+
+<h3>SAR (Shift Arithmetic Right = desplazamiento aritmético a la derecha)
+<p> Esta instrucción desplaza los bits del operando destino a la derecha tantos bits como indique el operando fuente. Esta forma de funcionamiento es similar a la de la instrucción shr; sin embargo, ambas instrucciones se diferencian en que sar, en vez introducir ceros por la izquierda del operando, replica el bit de mayor peso (bit de signo) en cada desplazamiento.
+
+![sar](https://user-images.githubusercontent.com/95391107/224459299-be17ab4d-56b2-45f2-8cad-5e06cb6cb26e.jpg)
+
+
+
+# 2.14 Obtención de una cadena con la representación hexadecimal
+<p> La conversión entre numeración binaria y hexadecimal es sencilla. Lo primero que se hace para una conversión de un número binario a hexadecimal es dividirlo en grupos de 4 bits
+
+Ejemplo con el Numero <code>101011 </code>
+<blockquote>
+<p> lo dividimos en grupos de 4 bits y nos queda:
+<pre>
+10; 1011 </pre>
+<p> Rellenando con ceros el último grupo (el de la izquierda):
+<pre> 0010; 1011 </pre>
+<p> después tomamos cada grupo como un número independiente y consideramos su valor en decimal:
+<pre> 0010 = 2   ;1011 = 11 </pre>
+<p> Pero como no podemos representar este número hexadecimal como 211 porqué sería un error, tenemos que sustituir todos los valores mayores a 9 por su respectiva representación en hexadecimal
+<pre>2BH ; La "H" Representa la base hexadecimal </pre>
+</blockquote>
+<h3> Conversión de Binario a Hexadecimal.
+<p> La conversión entre numeración binaria y hexadecimal es sencilla. Lo primero que se hace para una conversión de un número binario a hexadecimal es dividirlo en grupos de 4 bits, empezando de derecha a izquierda, En caso de que el último grupo sea menor de 4 bits se rellenan los faltantes con ceros 
+
+# 2.15 Captura y almacenamiento de datos numéricos
+<p> La captura y almacenamiento de datos numéricos se realiza mediante la utilización de registros y memoria. Los registros son zonas de almacenamiento interno de la CPU que se pueden acceder de forma rápida y eficiente, mientras que la memoria se utiliza para almacenar datos de forma más permanente.
+Las variables numéricas son muy útiles en ensamblador de la misma forma que en otros lenguajes de programación.
+<p> La utilización de datos numéricos es similar a la de cadenas, con la diferencia de que en vez de declarar las variables como db, se declaran como dw, lo cual significa que son variables numéricas.
+
+![cap](https://user-images.githubusercontent.com/95391107/224460870-be292400-b9ad-4c54-880a-5af0a2499c3c.jpg)
+
+
+# 2.16 Operaciones básicas sobre archivos de disco
+<p> Un archivo está identificado por un nombre y contiene datos en formato binario.
+<p> En lenguajes de alto nivel existen funciones especializadas que permiten el manejo de archivos de forma directa, con instrucciones como crear, leer o escribir archivo
+
+<p> Hay dos formas diferentes de utilizar archivos en ensamblador, la primera y más antigua es mediante bloques de control de archivo o FCB por sus siglas en inglés.
+
+<h3> FCB
+<p> Permite tener un gran número de archivos abiertos  y crear volúmenes en dispositivos de almacenamiento.
+El manejo de archivos con FCB utiliza el servicio 0FH de la instrucción 21h para abrir un archivo.
+Ejemplo:
+<blockquote>
+<pre>mov ah, 0FH  ->    Servicio para abrir un archivo.
+mov dx, OFFSET Archivo  ->    Se carga la dirección del archivo a dx, ‘Archivo’ es una variable que contiene la dirección del archivo al que se desea acceder.                                                                                    
+Int 21h  ->    Se llama la interrupción 21h, la cual ejecutara el servicio                                                                                0FH </pre>
+</blockquote>
+
+<h3> Handles
+
+Permite un manejo de errores más simple, utiliza la estructura de directorio del sistema operativo y es más sencillo para el programador.
+El manejo de archivos por Handles utiliza 3 servicios
+
+<pre>3CH: -> Crea un nuevo archivo.
+
+40H: -> Escribe sobre un archivo existente.
+
+3EH: -> Cierra un archivo que se encuentre abierto.
+
+</pre>
