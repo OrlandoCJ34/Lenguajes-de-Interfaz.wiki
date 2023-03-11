@@ -409,7 +409,7 @@ Ejemplo:
 <blockquote>
 <pre>mov ah, 0FH  ->    Servicio para abrir un archivo.
 mov dx, OFFSET Archivo  ->    Se carga la dirección del archivo a dx, ‘Archivo’ es una variable que contiene la dirección del archivo al que se desea acceder.                                                                                    
-Int 21h  ->    Se llama la interrupción 21h, la cual ejecutara el servicio                                                                                0FH </pre>
+Int 21h  ->    Se llama la interrupción 21h, la cual ejecutara el servicio 0FH                                                                              </pre>
 </blockquote>
 
 <h3> Handles
