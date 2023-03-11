@@ -21,3 +21,5 @@
 ###  [Practica 9 - Unidad 2](https://docs.google.com/document/d/1tMqKhPmAK7QHIycVS4i2RagYPGCBIYqF/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
 
 ###  [Practica 10 - Unidad 2](https://docs.google.com/document/d/1GNa9vn7_DukoPwAcAsuOyMwb1d1lx57K/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 11 - Unidad 2](https://docs.google.com/document/d/16lnER1WRFjr7LWptmdLSFIq3YOe2iLyT/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
