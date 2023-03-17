@@ -4,7 +4,7 @@ width="300"
 height="200"
 padding-top:1em>
 ### ¿Qué es ensamblador? 
-<p> Ensamblador es un a un tipo de programa informático que se encarga de traducir un fichero fuente escrito en un lenguaje ensamblador, a un fichero objeto que contiene código máquina, ejecutable directamente por el microprocesador </p>
+<p> Ensamblador es un tipo de programa informático que se encarga de traducir un fichero fuente escrito en un lenguaje ensamblador, a un fichero objeto que contiene código máquina, ejecutable directamente por el microprocesador </p>
 
  ### <b> Ensamblador NASM (Netwide Assembler)</b>
 
@@ -219,7 +219,7 @@ dec eax ; aqui decrementa el valor que tiene al </pre>
 
 <h3> LODC 
 <p>
-<code> LODC </code> EEsta instrucción permite cargar un carácter de una cadena.
+<code> LODC </code> Esta instrucción permite cargar un carácter de una cadena.
 
 <h3> LODW
 <p>
