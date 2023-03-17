@@ -23,3 +23,7 @@
 ###  [Practica 10 - Unidad 2](https://docs.google.com/document/d/1GNa9vn7_DukoPwAcAsuOyMwb1d1lx57K/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
 
 ###  [Practica 11 - Unidad 2](https://docs.google.com/document/d/16lnER1WRFjr7LWptmdLSFIq3YOe2iLyT/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 12 - Unidad 2](https://docs.google.com/document/d/11Gx5G8smqYDNRh8ga4eJr9-gbKmEmUCD/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
+
+###  [Practica 13 - Unidad 2](https://docs.google.com/document/d/15dEvFR9_01lfxt0R5YlqMlTqYCAxKtzN/edit?usp=sharing&ouid=107940372636982037161&rtpof=true&sd=true)
